@@ -1,0 +1,391 @@
+{|
+! Journal Name || Journal URL || Published by || Notes || Published Since || ISSN || In DOAJ? || DOAJ Seal? || WoS-indexed? || Society journal? || Library Country
+|-
+| Between || http://ojs.unica.it/index.php/between  || Published by University of Cagliari Library. || The international, peer-reviewed and open access Journal of the Italian Association for the Theory and Comparative History of Literature || 2011 ||  ||  ||  ||  ||  || Italy
+|-
+| Cartagine. Studi e Ricerche (CaSteR) || http://ojs.unica.it/index.php/caster || Published by University of Cagliari Library. || A journal of the Società Scientifica Scuola Archeologica Italiana di Cartagine (SAIC) || 2016 ||  ||  ||  ||  ||  || Italy
+|-
+| Critical Hermeneutics || http://ojs.unica.it/index.php/ecch || Published by University of Cagliari Library. || Biannual jnternational journal of philosophy || 2017 ||  ||  ||  ||  ||  || Italy
+|-
+| Layers. Archeologia Territorio Contesti || http://ojs.unica.it/index.php/layers/ || Published by University of Cagliari Library. || A peer-reviewed open access journal which focuses on archaeological research into the Landscape Archaeology || 2016 ||  ||  ||  ||  ||  || Italy
+|-
+| Medea || http://ojs.unica.it/index.php/medea/ || Published by University of Cagliari Library. ||  || 2015 ||  ||  ||  ||  ||  || Italy
+|-
+| Rhesis || https://rhesis.it/ || Published by University of Cagliari Library. || The journal is divided into two streams divided into two streams: (1) Linguistics and Philology, and (2) Literature  || 2010 ||  ||  ||  ||  ||  || Italy
+|-
+| Almatourism - Journal of Tourism, Culture and Territorial Development  || https://almatourism.unibo.it/ || Published by AlmaDL, University of Bologna Digital Library ||  || 2009 ||  ||  ||  ||  ||  || Italy
+|-
+| Annali Sismondi || https://annalisismondi.unibo.it/ || Published by AlmaDL, University of Bologna Digital Library ||  || 2015 ||  ||  ||  ||  ||  || Italy
+|-
+| Bibliothecae.it || https://bibliothecae.unibo.it/ || Published by AlmaDL, University of Bologna Digital Library ||  || 2012 ||  ||  ||  ||  ||  || Italy
+|-
+| Antropologia e Teatro. Rivista di Studi || https://antropologiaeteatro.unibo.it/ || Published by AlmaDL, University of Bologna Digital Library ||  || 2010 ||  ||  ||  ||  ||  || Italy
+|-
+| Bruno Pini Mathematical Analysis Seminar (BPMAS) || https://mathematicalanalysis.unibo.it/ || Published by AlmaDL, University of Bologna Digital Library ||  || 2006 ||  ||  ||  ||  ||  || Italy
+|-
+| Cinergie || https://cinergie.unibo.it/ || Published by AlmaDL, University of Bologna Digital Library ||  || 1999 ||  ||  ||  ||  ||  || Italy
+|-
+| Confluenze. Rivista di Studi Iberoamericani || https://confluenze.unibo.it/ || Published by AlmaDL, University of Bologna Digital Library || An online peer reviewed journal dedicated to Latin American studies in social sciences and humanities || 2009 ||  ||  ||  ||  ||  || Italy
+|-
+| Conservation Science in Cultural Heritage || https://conservation-science.unibo.it/ || Published by AlmaDL, University of Bologna Digital Library || This continues the journal previously known as 'Quaderni di Scienza della Conservazione' || 2001 ||  ||  ||  ||  ||  || Italy
+|-
+| Danza e ricerca || https://danzaericerca.unibo.it/ || Published by AlmaDL, University of Bologna Digital Library ||  || 2009 ||  ||  ||  ||  ||  || Italy
+|-
+| DISEGNARECON || https://disegnarecon.unibo.it/ || Published by AlmaDL, University of Bologna Digital Library ||  || 2006 ||  ||  ||  ||  ||  || Italy
+|-
+| Encyclopaideia || https://encp.unibo.it/ || Published by AlmaDL, University of Bologna Digital Library || It is a pedagogical journal in the cultural and scientific pedagogic Italian context. It publishes theoretical, methodological and political articles on key issues in the education field from a multidisciplinary and phenomenological point of view. || 1996 ||  ||  ||  ||  ||  || Italy
+|-
+| EQA (International Journal of Environmental Quality) || https://eqa.unibo.it/ || Published by AlmaDL, University of Bologna Digital Library ||  || 2009 ||  ||  || y || y || y || Italy
+|-
+| European Journal of Creative Practices in Cities and Landscapes (CPCL) || https://cpcl.unibo.it/ || Published by AlmaDL, University of Bologna Digital Library || Publishes innovative and original papers on cultural heritage in the built environment as a set of creative practices. || 2018 ||  ||  ||  ||  ||  || Italy
+|-
+| Figure || https://figure.unibo.it/ || Published by AlmaDL, University of Bologna Digital Library ||  || 2013 ||  ||  ||  ||  ||  || Italy
+|-
+| Governare la paura. Journal of interdisciplinary studies || https://governarelapaura.unibo.it/ || Published by AlmaDL, University of Bologna Digital Library || Publishes research on the themes of fear, security and risk || 2008 ||  ||  ||  ||  ||  || Italy
+|-
+| Histories of Postwar Architecture || https://hpa.unibo.it/issue/archive || Published by AlmaDL, University of Bologna Digital Library || Publishes innovative and original papers on post-war architecture, with no geographical, methodological, historiographical or disciplinary restrictions || 2017 ||  ||  ||  ||  ||  || Italy
+|-
+| IN_BO. Ricerche e progetti per il territorio, la città e l'architettura || https://in_bo.unibo.it/ || Published by AlmaDL, University of Bologna Digital Library ||  || 2008 ||  ||  ||  ||  ||  || Italy
+|-
+| INTRECCI d'arte || https://intreccidarte.unibo.it/ || Published by AlmaDL, University of Bologna Digital Library ||  || 2012 ||  ||  ||  ||  ||  || Italy
+|-
+| IpoTesi di Preistoria || https://ipotesidipreistoria.unibo.it/ || Published by AlmaDL, University of Bologna Digital Library ||  || 2008 ||  ||  ||  ||  ||  || Italy
+|-
+| Italian Journal of Mycology || https://italianmycology.unibo.it/ || Published by AlmaDL, University of Bologna Digital Library ||  || 1972 ||  ||  ||  ||  ||  || Italy
+|-
+| Journal of Formalized Reasoning || https://jfr.unibo.it/ || Published by AlmaDL, University of Bologna Digital Library ||  || 2008 ||  ||  ||  ||  ||  || Italy
+|-
+| Labour &amp; Law Issues || https://labourlaw.unibo.it/ || Published by AlmaDL, University of Bologna Digital Library ||  || 2015 ||  ||  ||  ||  ||  || Italy
+|-
+| Montesquieu.it || https://montesquieu.unibo.it/ || Published by AlmaDL, University of Bologna Digital Library ||  || 2009 ||  ||  ||  ||  ||  || Italy
+|-
+| Musica Docta || https://musicadocta.unibo.it/ || Published by AlmaDL, University of Bologna Digital Library ||  || 2011 ||  ||  ||  ||  ||  || Italy
+|-
+| piano b. Arti e culture visive || https://pianob.unibo.it/ || Published by AlmaDL, University of Bologna Digital Library ||  || 2016 ||  ||  ||  ||  ||  || Italy
+|-
+| PsicoArt – Rivista on line di arte e psicologia || https://psicoart.unibo.it/ || Published by AlmaDL, University of Bologna Digital Library ||  || 2010 ||  ||  ||  ||  ||  || Italy
+|-
+| Puente@Europa || https://puenteeuropa.unibo.it/ || Published by AlmaDL, University of Bologna Digital Library ||  || 2005 ||  ||  ||  ||  ||  || Italy
+|-
+| I quaderni del m.æ.s. - Journal of Mediæ Ætatis Sodalicium || https://maes.unibo.it/ || Published by AlmaDL, University of Bologna Digital Library ||  || 1998 ||  ||  ||  ||  ||  || Italy
+|-
+| Ricerche di Pedagogia e Didattica. Journal of Theories and Research in Education || https://rpd.unibo.it/ || Published by AlmaDL, University of Bologna Digital Library ||  || 2006 ||  ||  ||  ||  ||  || Italy
+|-
+| Scienza &amp; Politica || https://scienzaepolitica.unibo.it/ || Published by AlmaDL, University of Bologna Digital Library ||  || 1989 ||  ||  ||  ||  ||  || Italy
+|-
+| Series - International Journal of TV Serial Narratives || https://series.unibo.it/ || Published by AlmaDL, University of Bologna Digital Library ||  || 2015 ||  ||  ||  ||  ||  || Italy
+|-
+| Sociologica || https://sociologica.unibo.it/ || Published by AlmaDL, University of Bologna Digital Library ||  || 2007 ||  ||  ||  ||  ||  || Italy
+|-
+| Statistica || https://rivista-statistica.unibo.it/ || Published by AlmaDL, University of Bologna Digital Library ||  || 1931 ||  ||  ||  || y ||  || Italy
+|-
+| Studi Tributari Europei || https://ste.unibo.it/ || Published by AlmaDL, University of Bologna Digital Library ||  || 2009 ||  ||  ||  ||  ||  || Italy
+|-
+| Umanistica Digitale || https://umanisticadigitale.unibo.it/ || Published by AlmaDL, University of Bologna Digital Library ||  || 2017 ||  ||  ||  ||  ||  || Italy
+|-
+| University of Bologna Law Review || https://bolognalawreview.unibo.it/ || Published by AlmaDL, University of Bologna Digital Library ||  || 2016 ||  ||  ||  ||  ||  || Italy
+|-
+| USAbroad – Journal of American History and Politics || https://usabroad.unibo.it/ || Published by AlmaDL, University of Bologna Digital Library ||  || 2018 ||  ||  ||  ||  ||  || Italy
+|-
+| ZoneModa Journal || https://zmj.unibo.it/ || Published by AlmaDL, University of Bologna Digital Library ||  || 2017 ||  ||  ||  ||  ||  || Italy
+|-
+| Annali di botanica || https://ojs.uniroma1.it/index.php/Annalidibotanica || Published by University La Sapienza of Rome || founded the Journal under the name "Annuario del Regio Istituto Botanico di Roma" (Volumes I-X, 1885-1901), which was later changed in 1902 to Annali di Botanica || 1884 ||  ||  ||  || y ||  || Italy
+|-
+| Cognitive Philology || https://ojs.uniroma1.it/index.php/cogphil || Published by University La Sapienza of Rome || founded as Rivista di Filologia Cognitiva, changed name to Cognitive Philology in 2008 || 2003 ||  ||  ||  ||  ||  || Italy
+|-
+| Mediascapes journal || https://ojs.uniroma1.it/index.php/mediascapes || Published by University La Sapienza of Rome ||  || 2013 ||  ||  ||  ||  ||  || Italy
+|-
+| Memoria di Shakespeare. A Journal of Shakespearean Studies || https://ojs.uniroma1.it/index.php/MemShakespeare || Published by University La Sapienza of Rome ||  || 2014 ||  ||  ||  ||  ||  || Italy
+|-
+| Moneta e Credito || https://ojs.uniroma1.it/index.php/monetaecredito || Published by University La Sapienza of Rome ||  || 1948 ||  ||  ||  ||  ||  || Italy
+|-
+| Novecento transnazionale. Letterature, arti e culture / Transnational 20th Century. Literatures, Arts and Cultures || https://ojs.uniroma1.it/index.php/900Transnazionale || Published by University La Sapienza of Rome ||  || 2017 ||  ||  ||  ||  ||  || Italy
+|-
+| Organisms || https://ojs.uniroma1.it/index.php/Organisms || Published by University La Sapienza of Rome ||  || 2017 ||  ||  ||  ||  ||  || Italy
+|-
+| PSL Quarterly Review || https://ojs.uniroma1.it/index.php/PSLQuarterlyReview || Published by University La Sapienza of Rome ||  || 1947 ||  ||  ||  ||  ||  || Italy
+|-
+| Status Quaestionis || https://ojs.uniroma1.it/index.php/statusquaestionis || Published by University La Sapienza of Rome ||  || 2011 ||  ||  ||  ||  ||  || Italy
+|-
+| Tracce Urbane. Rivista Italiana Transdisciplinare di Studi Urbani || https://ojs.uniroma1.it/index.php/TU || Published by University La Sapienza of Rome ||  || 2017 ||  ||  ||  ||  ||  || Italy
+|-
+| Asian Literature and Translation || https://alt.cardiffuniversitypress.org/ || Published by Cardiff University Press ||  || 2013 ||  ||  ||  ||  ||  || UK
+|-
+| The British Student Doctor Journal || https://thebsdj.cardiffuniversitypress.org/ || Published by Cardiff University Press ||  || 2017 ||  ||  ||  ||  ||  || UK
+|-
+| Journal of Antipoetry Studies / Revista de Estudios Antipoéticos (JAPS-REVESA)  || https://japs-revesa.cardiffuniversitypress.org || Published by Cardiff University Press ||  || 2018 ||  ||  ||  ||  ||  || UK
+|-
+| JOMEC Journal || https://jomec.cardiffuniversitypress.org/ || Published by Cardiff University Press ||  || 2012 ||  ||  ||  ||  ||  || UK
+|-
+| Journal for Late Antique Religion and Culture || https://jlarc.cardiffuniversitypress.org/ || Published by Cardiff University Press ||  || 2007 ||  ||  ||  ||  ||  || UK
+|-
+| Journal of Corpora and Discourse Studies || https://jcads.cardiffuniversitypress.org/ || Published by Cardiff University Press ||  || 2018 ||  ||  ||  ||  ||  || UK
+|-
+| Martial Arts Studies || https://mas.cardiffuniversitypress.org/ || Published by Cardiff University Press ||  || 2015 ||  ||  ||  ||  ||  || UK
+|-
+| Romantic Textualities: Literature and Print Culture, 1780–1840 || https://romtext.cardiffuniversitypress.org/ || Published by Cardiff University Press ||  || 1997 ||  ||  ||  ||  ||  || UK
+|-
+| Welsh Economic Review || https://wer.cardiffuniversitypress.org/ || Published by Cardiff University Press ||  || 1988 ||  ||  ||  ||  ||  || UK
+|-
+| Studies in Social Justice || https://journals.library.brocku.ca/index.php/SSJ/index || Published by Brock University ||  || 2007 ||  ||  ||  ||  ||  || Canada
+|-
+| ti&lt; || https://journals.library.brocku.ca/index.php/ti/about || Published by Brock University ||  || 2012 ||  ||  ||  ||  ||  || Canada
+|-
+| Voix Plurielles || https://journals.library.brocku.ca/index.php/voixplurielles || Published by Brock University ||  || 2004 ||  ||  ||  ||  ||  || Canada
+|-
+| Brock Education || https://secure3.ed.brocku.ca/brocked/ || Published by Brock University ||  || 1991 ||  ||  ||  ||  ||  || Canada
+|-
+| Teaching and Learning || https://journals.library.brocku.ca/teachingandlearning/index.php/home || Published by Brock University ||  || 2002 ||  ||  ||  ||  ||  || Canada
+|-
+| The Brock Review || https://journals.library.brocku.ca/index.php/brockreview || Published by Brock University ||  || 1992 ||  ||  ||  ||  ||  || Canada
+|-
+| The General: Brock University Undergraduate Journal of History || https://journals.library.brocku.ca/index.php/bujh || Published by Brock University ||  || 2016 ||  ||  ||  ||  ||  || Canada
+|-
+| Symposium: a Student Journal of Science and Mathematics
+|-
+| ,https://digitalcommons.calpoly.edu/symposium/,Published by Cal Poly ||  San Luis Obispo" ||  || 2013 ||  ||  ||  ||  ||  || USA
+|-
+| Between the Species || https://digitalcommons.calpoly.edu/bts/ || Published by Cal Poly, San Luis Obispo ||  || 1985 ||  ||  ||  ||  ||  || USA
+|-
+| 
+|-
+| Focus: The Journal of Planning Practice and Education" || https://digitalcommons.calpoly.edu/focus/ || Published by Cal Poly, San Luis Obispo ||  || 2004 ||  ||  ||  ||  ||  || USA
+|-
+| The Forum: Journal of History || https://digitalcommons.calpoly.edu/forum/ || Published by Cal Poly, San Luis Obispo ||  || 2009 ||  ||  ||  ||  ||  || USA
+|-
+| The California Geographer || http://scholarworks.csun.edu/handle/10211.2/2186 || Published by California State University, Northridge ||  || 1960 ||  ||  ||  ||  || y || USA
+|-
+| Journal on Technology &amp; Persons with Disabilities || http://scholarworks.csun.edu/handle/10211.3/125007 || Published by California State University, Northridge ||  || 2013 ||  ||  ||  ||  ||  || USA
+|-
+| The New Journal of Student Research Abstracts || http://scholarworks.csun.edu/handle/10211.3/125029 || Published by California State University, Northridge ||  || 1995 ||  ||  ||  ||  ||  || USA
+|-
+| Tax Development Journal || http://scholarworks.csun.edu/handle/10211.3/155442 || Published by California State University, Northridge ||  || 2009 ||  ||  ||  ||  ||  || USA
+|-
+| Journal of Privacy and Confidentiality || https://journalprivacyconfidentiality.org/index.php/jpc || Published by Carnegie Mellon University ||  || 2009 ||  ||  ||  ||  ||  || USA
+|-
+| Theophilus: The Student Journal of Catholic Theological Union || http://newtheologyreview.org/index.php/ctustud/index || Published by Catholic Theological Union ||  || 2014 ||  ||  ||  ||  ||  || USA
+|-
+| International Journal of Undergraduate Research and Creative Activities (IJURCA) || https://commons.pacificu.edu/ijurca/ || Published by Central Washington University Library ||  || 2010 ||  ||  ||  ||  ||  || USA
+|-
+| Journal of Humanistic Mathematics || https://scholarship.claremont.edu/jhm/ || Published by Claremont Colleges Library ||  || 2011 ||  ||  ||  ||  ||  || USA
+|-
+| Performance Practice Review || https://scholarship.claremont.edu/ppr/ || Published by Claremont Colleges Library ||  || 1988 ||  ||  ||  ||  ||  || USA
+|-
+| Aliso: A Journal of Systematic and Evolutionary Botany || https://scholarship.claremont.edu/aliso/ || Published by Claremont Colleges Library ||  || 1948 ||  ||  ||  ||  ||  || USA
+|-
+| The Claremont-UC Undergraduate Research Conference Journal  || https://scholarship.claremont.edu/urceu/ || Published by Claremont Colleges Library ||  || 2007 ||  ||  ||  ||  ||  || USA
+|-
+| CODEE Journal || https://scholarship.claremont.edu/codee/ || Published by Claremont Colleges Library ||  || 1993 ||  ||  ||  ||  ||  || USA
+|-
+| International Yeats Studies || https://tigerprints.clemson.edu/iys/ || Published by Clemson University Library ||  || 2016 ||  ||  ||  ||  ||  || USA
+|-
+| Early Modern Culture || https://tigerprints.clemson.edu/emc/ || Published by Clemson University Library ||  || 2006 ||  ||  ||  ||  ||  || USA
+|-
+| Journal of South Carolina Water Resources || https://tigerprints.clemson.edu/jscwr/ || Published by Clemson University Library ||  || 2014 ||  ||  ||  ||  ||  || USA
+|-
+| Journal of Copyright in Education and Librarianship || https://www.jcel-pub.org/ || Published by Clemson University Press ||  || 2016 ||  ||  ||  ||  ||  || USA
+|-
+| Atlas of Maine || https://digitalcommons.colby.edu/atlas_docs/ || Published by Colby College Library ||  || 2005 ||  ||  ||  ||  ||  || USA
+|-
+| Journal of Environmental and Resource Economics at Colby (JEREC) || https://digitalcommons.colby.edu/jerec/ || Published by Colby College Library ||  || 2014 ||  ||  ||  ||  ||  || USA
+|-
+| Columbia Journal of Gender and Law || https://cjgl.cdrs.columbia.edu/ || Published by Columbia University Libraries ||  || 1991 || 2333-4339 ||  ||  ||  ||  || USA
+|-
+| Columbia Journal of Law &amp; the Arts || https://lawandarts.org/ || Published by Columbia University Libraries ||  || 1974 || 2161-9271 ||  ||  ||  ||  || USA
+|-
+| Columbia Journal of Race and Law || https://cjrl.columbia.edu/ || Published by Columbia University Libraries ||  || 2011 || 2155-2401 ||  ||  ||  ||  || USA
+|-
+| Columbia Journal of Tax Law || https://taxlawjournal.columbia.edu/ || Published by Columbia University Libraries ||  || 2010 || 2169-4680 ||  ||  ||  ||  || USA
+|-
+| Columbia Medical Review || https://medicalreview.columbia.edu/ || Published by Columbia University Libraries ||  || 2015 || 2380-7520 ||  ||  ||  ||  || USA
+|-
+| Columbia Social Work Review || https://cswr.columbia.edu/ || Published by Columbia University Libraries ||  || 2003 || 2164-1250 || y ||  ||  ||  || USA
+|-
+| Consilience: The Journal of Sustainable Development || https://consiliencejournal.org/ || Published by Columbia University Libraries ||  || 2009 || 1948-3074 ||  ||  ||  ||  || USA
+|-
+| Current Musicology || https://currentmusicology.columbia.edu/ || Published by Columbia University Libraries ||  || 1965 || 2640-883X ||  ||  ||  ||  || USA
+|-
+| Tremor and Other Hyperkinetic Movements || https://tremorjournal.org/ || Published by Columbia University Libraries ||  || 2011 || 2160-8288 || y ||  ||  ||  || USA
+|-
+| Working Papers in Applied Linguistics and TESOL || https://tesolal.columbia.edu/ || Published by Columbia University Libraries ||  || 2001 || 2576-2907 || y ||  ||  ||  || USA
+|-
+| Linguistic Discovery || https://journals.dartmouth.edu/cgi-bin/WebObjects/Journals.woa/xmlpage/1/issue || Published by Dartmouth College Library ||  || 2002 || 1537-0852 ||  ||  ||  ||  || USA
+|-
+| DBS Business Review || https://dbsbusinessreview.ie/index.php/journal || Published by the Dublin Business School Library ||  || 2017 ||  ||  ||  ||  ||  || Ireland
+|-
+| Studies in Arts and Humanities Journal || http://sahjournal.com/index.php/sah || Published by the Dublin Business School Library ||  || 2015 || 2009-8278 ||  ||  ||  ||  || Ireland
+|-
+| Journal of Aviation/Aerospace Education &amp; Research (JAAER) || https://commons.erau.edu/jaaer/ || Embry-Riddle Aeronautical University Library ||  || 1990 || 2329-258X ||  ||  ||  ||  || USA
+|-
+| Beyond: Undergraduate Research Journal || https://commons.erau.edu/beyond/ || Embry-Riddle Aeronautical University Library ||  || 2016 ||  ||  ||  ||  ||  || USA
+|-
+| International Bulletin of Political Psychology (IBPP) || https://commons.erau.edu/ibpp/ || Embry-Riddle Aeronautical University Library ||  || 1996 || 1094-6039 ||  ||  ||  ||  || USA
+|-
+| International Journal of Aviation, Aeronautics, and Aerospace (IJAAA) || https://commons.erau.edu/ijaaa/ || Embry-Riddle Aeronautical University Library ||  || 2014 || 2374-6793 || y ||  ||  ||  || USA
+|-
+| Journal of Digital Forensics, Security and Law (JDFSL) || https://commons.erau.edu/jdfsl/ || Embry-Riddle Aeronautical University Library ||  || 2006 || 1558-7223 ||  ||  ||  ||  || USA
+|-
+| McNair Scholars Research Journal -ERAU || https://commons.erau.edu/mcnair/ || Embry-Riddle Aeronautical University Library ||  || 2014 ||  ||  ||  ||  ||  || USA
+|-
+| McNair Scholars Research Journal -Eastern Michigan University || https://commons.emich.edu/mcnair/ || Eastern Michigan University Library ||  || 2008 || 2166-109X ||  ||  ||  ||  || USA
+|-
+| Acta Cogitata || https://commons.emich.edu/ac/ || Eastern Michigan University Library ||  || 2019 || 2330-5118 ||  ||  ||  ||  || USA
+|-
+| Global Advances in Business Communication || https://commons.emich.edu/gabc/ || Eastern Michigan University Library ||  || 2012 || 2164-1692 ||  ||  ||  ||  || USA
+|-
+| LOEX Quarterly || https://commons.emich.edu/loexquarterly/ || Eastern Michigan University Library ||  || 1974 || 1547-0172 ||  ||  ||  ||  || USA
+|-
+| Democratic Communiqué || http://journals.fcla.edu/demcom || Florida Atlantic University Libraries ||  || 1982 || 1555-8967 ||  ||  ||  ||  || USA
+|-
+| The Florida Geographer || http://journals.fcla.edu/flgeog || Florida Atlantic University Libraries ||  || 1964 || 0739-0041 ||  ||  ||  ||  || USA
+|-
+| Florida Atlantic University Undergraduate Law Journal || http://journals.fcla.edu/FAU_UndergraduateLawJournal || Florida Atlantic University Libraries ||  || 2019 ||  ||  ||  ||  ||  || USA
+|-
+| Florida Atlantic University Undergraduate Research Journal (FAURJ) || http://journals.fcla.edu/faurj || Florida Atlantic University Libraries ||  || 2012 ||  ||  ||  ||  ||  || USA
+|-
+| Class, Race and Corporate Power || https://digitalcommons.fiu.edu/classracecorporatepower/ || Florida International University Libraries ||  || 2013 || 2330-6297 ||  ||  ||  ||  || USA
+|-
+| The Owl: Florida State University's Undergraduate Research Journal || http://journals.fcla.edu/owl || Florida State University Libraries ||  || 2011 ||  ||  ||  ||  ||  || USA
+|-
+| Journal of Art for Life || http://journals.fcla.edu/jafl/index || Florida State University Libraries ||  || 2010 || 2164-2273 ||  ||  ||  ||  || USA
+|-
+| Narrative and Conflict: Explorations in Theory and Practice || https://journals.gmu.edu/index.php/NandC || George Mason University Libraries ||  || 2013 ||  ||  ||  ||  ||  || USA
+|-
+| Innovations in Teaching &amp; Learning Conference Proceedings || https://journals.gmu.edu/index.php/ITLCP || George Mason University Libraries ||  || 2009 ||  ||  ||  ||  ||  || USA
+|-
+| Journal of Inclusive Postsecondary Education || https://journals.gmu.edu/index.php/jipe || George Mason University Libraries ||  || 2019 ||  ||  ||  ||  ||  || USA
+|-
+| Journal of Mason Graduate Research || https://journals.gmu.edu/index.php/jmgr || George Mason University Libraries ||  || 2014 ||  ||  ||  ||  ||  || USA
+|-
+| Language Arts Journal of Michigan (LAJM) || https://scholarworks.gvsu.edu/lajm/ || Grand Valley State University Libraries ||  || 1985 || 2168-149X ||  ||  ||  ||  || USA
+|-
+| Academic Labor: Research and Artistry || https://digitalcommons.humboldt.edu/alra/ || Humboldt State University Library ||  || 2017 ||  ||  ||  ||  ||  || USA
+|-
+| Humboldt Journal of Social Relations || https://digitalcommons.humboldt.edu/hjsr/ || Humboldt State University Library ||  || 1973 || 0160-4341 ||  ||  ||  ||  || USA
+|-
+| Toyon Literary Magazine || https://digitalcommons.humboldt.edu/toyon/ || Humboldt State University Library ||  || 1954 || 2640-4176 ||  ||  ||  ||  || USA
+|-
+| Undergraduate Economic Review || https://digitalcommons.iwu.edu/uer/ || Illinois Wesleyan University Libraries ||  || 2005 ||  ||  ||  ||  ||  || USA
+|-
+| Journal of the Scholarship of Teaching and Learning || https://scholarworks.iu.edu/journals/index.php/josotl/index || Indiana University Libraries ||  || 2001 || 1527-9316 ||  ||  ||  ||  || USA
+|-
+| Children's Folklore Review || https://scholarworks.iu.edu/journals/index.php/cfr/index || Indiana University Libraries ||  || 1979 || 0739-5558 ||  ||  ||  || American Folklore Society || USA
+|-
+| Ethnomusicology Translations || https://scholarworks.iu.edu/journals/index.php/emt || Indiana University Libraries ||  || 2015 || 2473-6422 ||  ||  ||  || Society for Ethnomusicology || USA
+|-
+| Journal of Global Engagement and Transformation || https://scholarworks.iu.edu/journals/index.php/joget || Indiana University Libraries ||  || 2017 || 2572-455X ||  ||  ||  ||  || USA
+|-
+| Global Journal of Transformative Education || https://scholarworks.iu.edu/journals/index.php/gjte || Indiana University Libraries ||  || 2019 || 2640-1533 ||  ||  ||  ||  || USA
+|-
+| Hindsight: The Journal of Optometry History || https://scholarworks.iu.edu/journals/index.php/hindsight || Indiana University Libraries ||  || 1970 || 2374-3271 ||  ||  ||  || The Optometric Historical Society || USA
+|-
+| The Hoosier Science Teacher || https://scholarworks.iu.edu/journals/index.php/thst || Indiana University Libraries ||  || 1978 || 2475-451X ||  ||  ||  ||  || USA
+|-
+| Indiana Journal of Earth Sciences || https://scholarworks.iu.edu/journals/index.php/IJES || Indiana University Libraries ||  || 2019 ||  ||  ||  ||  ||  || USA
+|-
+| Indiana Magazine of History || https://scholarworks.iu.edu/journals/index.php/imh || Indiana University Libraries ||  || 1905 || 1942-9711 ||  ||  ||  ||  || USA
+|-
+| Indiana University Journal of Undergraduate Research (IUJUR) || https://scholarworks.iu.edu/journals/index.php/iujur || Indiana University Libraries ||  || 2015 || 2379-5611 ||  ||  ||  ||  || USA
+|-
+| International Journal of Designs for Learning || https://scholarworks.iu.edu/journals/index.php/ijdl || Indiana University Libraries ||  || 2010 || 2159-449X ||  ||  ||  ||  || USA
+|-
+| InULA Notes: Indiana University Librarians Association || https://scholarworks.iu.edu/journals/index.php/inula || Indiana University Libraries ||  || 1985 || 2334-1645 ||  ||  ||  ||  || USA
+|-
+| Journal of Teaching and Learning with Technology (JoTLT)  || https://scholarworks.iu.edu/journals/index.php/jotlt || Indiana University Libraries ||  || 2012 || 2165-2554 ||  ||  ||  ||  || USA
+|-
+| Journal of the Student Personnel Association at Indiana University || https://scholarworks.iu.edu/journals/index.php/jiuspa || Indiana University Libraries ||  || 1967 || 2334-1548 ||  ||  ||  ||  || USA
+|-
+| The Medieval Review || https://scholarworks.iu.edu/journals/index.php/tmr || Indiana University Libraries ||  || 1993 || 1096-746X ||  ||  ||  ||  || USA
+|-
+| Museum Anthropology Review (MAR) || https://scholarworks.iu.edu/journals/index.php/mar || Indiana University Libraries ||  || 2007 || 1938-5145 ||  ||  ||  ||  || USA
+|-
+| New Directions in Folklore (NDiF) || https://scholarworks.iu.edu/journals/index.php/ndif || Indiana University Libraries ||  || 1997 || 2161-9964 ||  ||  ||  ||  || USA
+|-
+| Physical Disabilities: Education and Related Services (PDERS) || https://scholarworks.iu.edu/journals/index.php/pders || Indiana University Libraries ||  || 1982 || 2372-451X ||  ||  ||  ||  || USA
+|-
+| Studies in Digital Heritage (SDH) || https://scholarworks.iu.edu/journals/index.php/sdh || Indiana University Libraries ||  || 2017 || 2574-1748 || y ||  ||  ||  || USA
+|-
+| Journal of Critical Thought and Praxis || https://lib.dr.iastate.edu/jctp/ || Iowa State University Libraries ||  || 2012 || 2325-1204 ||  ||  ||  ||  || USA
+|-
+| Agricultural Law Digest || https://lib.dr.iastate.edu/aglawdigest/ || Iowa State University Libraries ||  || 1990 || 1051-2780 ||  ||  ||  ||  || USA
+|-
+| Sketch || https://lib.dr.iastate.edu/sketch/ || Iowa State University Libraries ||  || 1934 ||  ||  ||  ||  ||  || USA
+|-
+| The Journal of Conventional Weapons Destruction || https://commons.lib.jmu.edu/cisr-journal/ || James Madison University Libraries ||  || 1997 || 1533-9440 ||  ||  ||  ||  || USA
+|-
+| International Journal on Responsibility (IJR) || https://commons.lib.jmu.edu/ijr/ || James Madison University Libraries ||  || 2017 || 2576-0955 ||  ||  ||  ||  || USA
+|-
+| Madison Historical Review || https://commons.lib.jmu.edu/mhr/ || James Madison University Libraries ||  || 2003 ||  ||  ||  ||  ||  || USA
+|-
+| Studies in 20th &amp; 21st Century Literature (STTCL) || https://newprairiepress.org/sttcl/ || Kansas State University Libraries ||  || 1976 ||  ||  ||  ||  ||  || USA
+|-
+| HIMALAYA: The Journal of the Association for Nepal and Himalayan Studies || https://digitalcommons.macalester.edu/himalaya/ || Macalester College Libraries ||  || 1980 || 2471-3716 ||  ||  ||  || the Association for Nepal and Himalayan Studies (ANHS) || USA
+|-
+| Tapestries: Interwoven Voices of Local and Global Identities || https://digitalcommons.macalester.edu/tapestries/ || Macalester College Libraries ||  || 2010 || 2154-4301 ||  ||  ||  ||  || USA
+|-
+| The Journal of Indian Ocean World Studies || http://jiows.mcgill.ca/ || McGill University Library ||  || 2017 || 2561-3111 ||  ||  ||  ||  || Canada
+|-
+| Education Libraries || http://educationlibraries.mcgill.ca/ || McGill University Library ||  || 1977 || 0148-1061 ||  ||  ||  || Special Libraries Association || Canada
+|-
+| McGill Journal of Education || http://mje.mcgill.ca/ || McGill University Library ||  || 1966 || 1916-0666 ||  ||  ||  ||  || Canada
+|-
+| Canadian Review of Art Education: Research and Issues || http://crae.mcgill.ca/ || McGill University Library ||  || 1974 || 0706-8107 ||  ||  ||  ||  || Canada
+|-
+| International Journal of Whole Person Care  || http://ijwpc.mcgill.ca/index || McGill University Library ||  || 2014 || 2291-918X ||  ||  ||  ||  || Canada
+|-
+| Montreal Architectural Review || http://mar.mcgill.ca/ || McGill University Library ||  || 2014 || 2368-6952 ||  ||  ||  ||  || Canada
+|-
+| Ticker: The Academic Business Librarianship Review || http://ticker.mcgill.ca/ || McGill University Library ||  || 2015 || 2369-9779 ||  ||  ||  ||  || Canada
+|-
+| NUGSE Research in Education || https://nugserie.nu.edu.kz/index.php/NUGSERIE || Nazarbayev University Library ||  || 2016 || 2518-7619 ||  ||  ||  ||  || Kazakhstan
+|-
+| NU Writing || https://openjournals.neu.edu/nuwriting/home || Northeastern University Library ||  || 2012 ||  ||  ||  ||  ||  || USA
+|-
+| Politica Northwestern || https://politica-northwestern.ghost.io/ || Northwestern University Libraries ||  || 2018 ||  ||  ||  ||  ||  || USA
+|-
+| Journal of Librarianship and Scholarly Communication || https://jlsc-pub.org/ || Pacific University Libraries ||  || 2012 || 2162-3309 ||  ||  ||  ||  || USA
+|-
+| Health and Interprofessional Practice || https://commons.pacificu.edu/hip/ || Pacific University Libraries ||  || 2011 || 2159-1253 ||  ||  ||  ||  || USA
+|-
+| Essays in Philosophy || https://commons.pacificu.edu/eip/ || Pacific University Libraries ||  || 2000 || 1526-0569 ||  ||  ||  ||  || USA
+|-
+| International Journal of Undergraduate Research and Creative Activities (IJURCA) || https://commons.pacificu.edu/ijurca/ || Pacific University Libraries ||  || 2009 || 2168-0620 ||  ||  ||  ||  || USA
+|-
+| Res Cogitans || https://commons.pacificu.edu/rescogitans/ || Pacific University Libraries ||  || 2010 || 2155-4838 ||  ||  ||  ||  || USA
+|-
+| International Journal of Education and the Arts || http://www.ijea.org/ || Penn State University Libraries ||  || 2000 || 1529-8094 ||  ||  ||  ||  || USA
+|-
+| Western Pennsylvania History || https://journals.psu.edu/wph || Penn State University Libraries ||  || 1918 || 1525-4755 ||  ||  ||  ||  || USA
+|-
+| The Mentor: Innovative Scholarship on Academic Advising || https://journals.psu.edu/mentor || Penn State University Libraries ||  || 1999 || 1521-2211 ||  ||  ||  ||  || USA
+|-
+| New Errands: The Undergraduate Journal of American Studies || https://journals.psu.edu/ne/index || Penn State University Libraries ||  || 2013 || 2375-6748 ||  ||  ||  ||  || USA
+|-
+| IK: Other Ways of Knowing || https://journals.psu.edu/ik/index || Penn State University Libraries ||  || 2015 || 2377-3413 ||  ||  ||  ||  || USA
+|-
+| Pepperdine Law Review || https://digitalcommons.pepperdine.edu/plr/ || Pepperdine University Libraries ||  || 1974 ||  ||  ||  ||  ||  || USA
+|-
+| Leaven || https://digitalcommons.pepperdine.edu/leaven/ || Pepperdine University Libraries ||  || 1990 ||  ||  ||  ||  ||  || USA
+|-
+| Pepperdine Dispute Resolution Law Journal || https://digitalcommons.pepperdine.edu/drlj/ || Pepperdine University Libraries ||  || 2000 || 1536-3090 ||  ||  ||  ||  || USA
+|-
+| The Journal of Business, Entrepreneurship and the Law || https://law.pepperdine.edu/jbel/ || Pepperdine University Libraries ||  || 2007 ||  ||  ||  ||  ||  || USA
+|-
+| Global Tides || https://digitalcommons.pepperdine.edu/globaltides/ || Pepperdine University Libraries ||  || 2007 ||  ||  ||  ||  ||  || USA
+|-
+| National Association of Administrative Law Judiciary || https://digitalcommons.pepperdine.edu/naalj/ || Pepperdine University Libraries ||  || 1981 || 0735-0821 ||  ||  ||  ||  || USA
+|-
+| Pepperdine Journal of Communication Research || https://digitalcommons.pepperdine.edu/pjcr/ || Pepperdine University Libraries ||  || 2013 ||  ||  ||  ||  ||  || USA
+|-
+| The Journal of Entrepreneurial Finance || https://digitalcommons.pepperdine.edu/jef/ || Pepperdine University Libraries ||  || 1991 || 2373-1761 ||  ||  ||  ||  || USA
+|-
+| Communications in Information Literacy || https://pdxscholar.library.pdx.edu/comminfolit/ || Portland State University Library ||  || 2007 || 1933-5954 ||  ||  ||  ||  || USA
+|-
+| Anthos || https://pdxscholar.library.pdx.edu/anthos/ || Portland State University Library ||  || 2009 || 2375-7809 ||  ||  ||  ||  || USA
+|-
+| Hatfield Graduate Journal of Public Affairs || https://pdxscholar.library.pdx.edu/hgjpa/ || Portland State University Library ||  || 2016 || 2474-1078 ||  ||  ||  ||  || USA
+|-
+| Northwest Journal of Teacher Education || https://pdxscholar.library.pdx.edu/nwjte/ || Portland State University Library ||  || 2001 || 2638-4035 ||  ||  ||  ||  || USA
+|-
+| PSU McNair Scholars Journal || https://pdxscholar.library.pdx.edu/mcnair/ || Portland State University Library ||  || 2004 || 2375-7833 ||  ||  ||  ||  || USA
+|}
